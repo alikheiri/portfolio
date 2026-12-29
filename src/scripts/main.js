@@ -322,16 +322,22 @@
           <div class="proj-block">
             <div class="proj-block-head">
               <h2 class="proj-block-title">${c.photoTitle}</h2>
-              <a href="${D.links.driveRoot}" target="_blank" rel="noopener" class="mono" style="font-size:0.66rem;color:var(--grey);">Drive Archive ↗</a>
+              <a href="${D.links.photosDriveFolder}" target="_blank" rel="noopener" class="mono" style="font-size:0.66rem;color:var(--grey);">Drive Archive ↗</a>
             </div>
-            <div class="media-grid-4">
-              ${D.photos.map((p, i) => `
-                <button type="button" class="media-card" data-pi="${i}">
-                  <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" /></div>
-                  <div class="media-title">${p.title}</div>
-                  <div class="media-meta">${p.series}</div>
-                </button>`).join('')}
-            </div>
+            ${D.photos.length ? `
+              <div class="media-grid-4">
+                ${D.photos.map((p, i) => `
+                  <button type="button" class="media-card" data-pi="${i}">
+                    <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" /></div>
+                    <div class="media-title">${p.title}</div>
+                    <div class="media-meta">${p.series}</div>
+                  </button>`).join('')}
+              </div>` : `
+              <div style="padding:2.5rem 0;border-bottom:1px solid var(--line);">
+                <a href="${D.links.photosDriveFolder}" target="_blank" rel="noopener" class="btn-line" style="margin-top:0;">
+                  ${lang === 'fa' ? 'مشاهده آرشیو عکس‌ها در گوگل درایو ↗' : 'Open Photos Archive in Google Drive ↗'}
+                </a>
+              </div>`}
           </div>
 
           <!-- Graphic Design -->
@@ -389,17 +395,23 @@
               <h2 class="proj-block-title">${c.photoTitle}</h2>
               <div style="display:flex;gap:1.25rem;align-items:center;">
                 <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="mono ltr-inline" style="font-size:0.66rem;color:var(--grey);">@exnim ↗</a>
-                <a href="${D.links.driveRoot}" target="_blank" rel="noopener" class="mono" style="font-size:0.66rem;color:var(--grey);">Drive Archive ↗</a>
+                <a href="${D.links.photosDriveFolder}" target="_blank" rel="noopener" class="mono" style="font-size:0.66rem;color:var(--grey);">Drive Archive ↗</a>
               </div>
             </div>
-            <div class="media-grid-4">
-              ${D.photos.map((p, i) => `
-                <button type="button" class="media-card" data-pi="${i}">
-                  <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" /></div>
-                  <div class="media-title">${p.title}</div>
-                  <div class="media-meta">${p.series}</div>
-                </button>`).join('')}
-            </div>
+            ${D.photos.length ? `
+              <div class="media-grid-4">
+                ${D.photos.map((p, i) => `
+                  <button type="button" class="media-card" data-pi="${i}">
+                    <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" /></div>
+                    <div class="media-title">${p.title}</div>
+                    <div class="media-meta">${p.series}</div>
+                  </button>`).join('')}
+              </div>` : `
+              <div style="padding:3rem 0;border-bottom:1px solid var(--line);">
+                <a href="${D.links.photosDriveFolder}" target="_blank" rel="noopener" class="btn-line" style="margin-top:0;">
+                  ${lang === 'fa' ? 'مشاهده آرشیو عکس‌ها در گوگل درایو ↗' : 'Open Photos Archive in Google Drive ↗'}
+                </a>
+              </div>`}
           </div>
 
           <div class="essay-band">

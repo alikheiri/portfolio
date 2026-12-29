@@ -21,6 +21,7 @@ window.PORTFOLIO_DATA = {
     apparatusExanimate: 'https://apparatuss.com/exanimate/',
     awardVideoId: '1WQE0e0PHcKs2fG746MnyNUZ_7GTIPMNW',
     awardVideoUrl: 'https://drive.google.com/file/d/1WQE0e0PHcKs2fG746MnyNUZ_7GTIPMNW/view?usp=drive_link',
+    photosDriveFolder: 'https://drive.google.com/drive/folders/1fC0vAm90PBZ3IV4QP7eHCu6g2mxCuolC?usp=drive_link',
   },
 
   ui: {
@@ -761,20 +762,7 @@ window.PORTFOLIO_DATA = {
     { id: '1RN-qbRB8MwAfh25lCrDwWBebFN1yMyrg', title: 'Shokolat Farangi — Cup', cat: 'reels', meta: 'Reel · 63 MB', thumb: 'assets/videos/shokolat-cup.jpg', vertical: true },
   ],
 
-  photos: [
-    { src: 'assets/photos/ssg-night-1.jpg', series: 'Siman Saman Gharb', title: 'Night Study I' },
-    { src: 'assets/photos/ssg-night-2.jpg', series: 'Siman Saman Gharb', title: 'Night Study II' },
-    { src: 'assets/photos/ssg-bw-1.jpg', series: 'Siman Saman Gharb', title: 'Monochrome I' },
-    { src: 'assets/photos/ssg-bw-2.jpg', series: 'Siman Saman Gharb', title: 'Monochrome II' },
-    { src: 'assets/photos/berno-1.jpg', series: 'Berno', title: 'Editorial I' },
-    { src: 'assets/photos/berno-2.jpg', series: 'Berno', title: 'Editorial II' },
-    { src: 'assets/photos/alla-1.jpg', series: 'Alla', title: 'Culinary I' },
-    { src: 'assets/photos/gold-1.jpg', series: 'Gold', title: 'Jewelry I' },
-    { src: 'assets/photos/rojan-1.jpg', series: 'Rojan Scarf', title: 'Textile I' },
-    { src: 'assets/photos/tehran-1.jpg', series: 'Tehran Home', title: 'Object I' },
-    { src: 'assets/photos/tavazo-1.jpg', series: 'Tavazo', title: 'Packaging I' },
-    { src: 'assets/photos/zeero-1.jpg', series: 'Zeero', title: 'EV Study I' },
-  ],
+  photos: [],
 
   graphics: [
     { src: 'assets/graphics/logos/logo-447c.jpg', title: '447-C', cat: 'Logo', contain: true },
