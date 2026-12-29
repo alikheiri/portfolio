@@ -23,7 +23,7 @@
     if (!raw || raw === '/') return { page: 'home', slug: null };
     const parts = raw.replace(/^\//, '').split('/');
     if (parts[0] === 'films' && parts[1]) return { page: 'film-detail', slug: parts[1] };
-    if (['films', 'projects', 'about', 'filmography', 'contact'].includes(parts[0])) {
+    if (['films', 'photo', 'color', 'projects', 'about', 'filmography', 'contact'].includes(parts[0])) {
       return { page: parts[0], slug: null };
     }
     return { page: 'home', slug: null };
@@ -34,7 +34,9 @@
     const nav = t().nav;
     document.querySelectorAll('[data-nav]').forEach((a) => {
       const k = a.dataset.nav;
-      a.textContent = nav[k];
+      const lbl = a.querySelector('.nav-label');
+      if (lbl) lbl.textContent = nav[k] || k;
+      else a.textContent = nav[k] || k;
       const active = (route.page === k) || (route.page === 'film-detail' && k === 'films');
       a.classList.toggle('active', active);
     });
@@ -124,7 +126,10 @@
           <div class="page-head">
             <div>
               <div class="eyebrow">${c.eyebrow}</div>
-              <h1 class="page-title">${c.title}</h1>
+              <div class="page-title-row">
+                <h1 class="page-title">${c.title}</h1>
+                <img src="assets/graphics/logos/logo-447c.jpg" alt="447-C" class="page-brand-logo page-logo-447c" />
+              </div>
             </div>
             <p class="page-lead">${c.lead}</p>
           </div>
@@ -330,6 +335,116 @@
     document.querySelectorAll('[data-vid]').forEach((b) => b.addEventListener('click', () => openVideo(b.dataset.vid, b.dataset.vt, b.dataset.vv === 'true')));
     document.querySelectorAll('[data-pi]').forEach((b) => b.addEventListener('click', () => openLightbox(D.photos.map((p) => ({ src: p.src, title: `${p.series} — ${p.title}` })), Number(b.dataset.pi))));
     document.querySelectorAll('[data-gi]').forEach((b) => b.addEventListener('click', () => openLightbox(D.graphics.map((g) => ({ src: g.src, title: `${g.title} (${g.cat})` })), Number(b.dataset.gi))));
+  }
+
+  /* ------------------------------------------------------------------------
+     PHOTO (EXNIM) — Dedicated Photography Page
+     ------------------------------------------------------------------------ */
+  function renderPhoto() {
+    const c = t().projects;
+    const eyebrow = lang === 'fa' ? '۰۲ / عکاسی · EXNIM' : '02 / Photography · EXNIM';
+    const title = lang === 'fa' ? 'عکس' : 'Photo';
+    const lead = lang === 'fa' ? 'آرشیو عکاسی و مجموعه امپرسیونیستی exnim [exanimate].' : 'Photography archive and the impressionist series exnim [exanimate].';
+    app().innerHTML = `
+      <section class="page-band page-enter">
+        <div class="wrap">
+          <div class="page-head">
+            <div>
+              <div class="eyebrow">${eyebrow}</div>
+              <div class="page-title-row">
+                <h1 class="page-title">${title}</h1>
+                <img src="assets/graphics/logos/logo-exnim.png" alt="EXNIM" class="page-brand-logo page-logo-exnim" />
+              </div>
+            </div>
+            <p class="page-lead">${lead}</p>
+          </div>
+
+          <div class="proj-block">
+            <div class="proj-block-head">
+              <h2 class="proj-block-title">${c.photoTitle}</h2>
+              <div style="display:flex;gap:1.25rem;align-items:center;">
+                <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="mono ltr-inline" style="font-size:0.66rem;color:var(--grey);">@exnim ↗</a>
+                <a href="${D.links.driveRoot}" target="_blank" rel="noopener" class="mono" style="font-size:0.66rem;color:var(--grey);">Drive Archive ↗</a>
+              </div>
+            </div>
+            <div class="media-grid-4">
+              ${D.photos.map((p, i) => `
+                <button type="button" class="media-card" data-pi="${i}">
+                  <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" /></div>
+                  <div class="media-title">${p.title}</div>
+                  <div class="media-meta">${p.series}</div>
+                </button>`).join('')}
+            </div>
+          </div>
+
+          <div class="essay-band">
+            <div class="essay-head">
+              <div class="eyebrow">${lang === 'fa' ? 'مجموعه عکس · APPARATUS' : 'PHOTOGRAPHY SERIES · APPARATUS (ORIGINAL PERSIAN TEXT)'}</div>
+              <h2 class="essay-title">${lang === 'fa' ? D.exanimateFeature.titleFa : D.exanimateFeature.titleEn}</h2>
+              <div class="essay-byline ltr-inline">exnim [exanimate] · ${D.exanimateFeature.source}</div>
+            </div>
+            <div class="essay-body" dir="rtl" lang="fa">
+              ${D.exanimateFeature.paragraphs.map((p) => `<p>${p}</p>`).join('')}
+              <div style="margin-top:1.75rem;">
+                <a href="${D.exanimateFeature.url}" target="_blank" rel="noopener" class="btn-line">${lang === 'fa' ? D.exanimateFeature.ctaFa : D.exanimateFeature.ctaEn}</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>`;
+
+    document.querySelectorAll('[data-pi]').forEach((b) => b.addEventListener('click', () => openLightbox(D.photos.map((p) => ({ src: p.src, title: `${p.series} — ${p.title}` })), Number(b.dataset.pi))));
+  }
+
+  /* ------------------------------------------------------------------------
+     COLOR — Dedicated Color Grading Page
+     ------------------------------------------------------------------------ */
+  function renderColor() {
+    const c = t().projects;
+    const eyebrow = lang === 'fa' ? '۰۳ / اصلاح رنگ' : '03 / Color Grading';
+    const title = lang === 'fa' ? 'رنگ' : 'Color';
+    const lead = lang === 'fa' ? 'نمونه اصلاح رنگ، مقایسه پیش و پس و اسکوپ‌های تصویر.' : 'Selected color grading study with interactive LOG / graded comparison and scopes.';
+    app().innerHTML = `
+      <section class="page-band page-enter">
+        <div class="wrap">
+          <div class="page-head">
+            <div>
+              <div class="eyebrow">${eyebrow}</div>
+              <h1 class="page-title">${title}</h1>
+            </div>
+            <p class="page-lead">${lead}</p>
+          </div>
+
+          <div class="proj-block">
+            <div class="proj-block-head">
+              <h2 class="proj-block-title">${c.colorTitle}</h2>
+              <span class="mono" style="font-size:0.66rem;color:var(--grey);">${c.colorNote}</span>
+            </div>
+            <div class="compare-wrap" id="cmpRoad">
+              <img src="assets/color/grade-before-aligned.jpg" alt="Raw LOG highland road" />
+              <div class="compare-after"><img src="assets/color/grade-after-aligned.jpg" alt="Graded highland road" /></div>
+              <div class="compare-line"><div class="compare-knob">↔</div></div>
+              <span class="compare-tag l">${c.raw}</span>
+              <span class="compare-tag r">${c.graded}</span>
+              <input type="range" min="0" max="100" value="50" class="compare-range" id="cmpRange" aria-label="Compare raw and graded frame" />
+            </div>
+            <div class="scopes-grid">
+              <figure class="scope-fig"><img src="assets/color/scope-before.jpg" alt="Scope before" /><figcaption>${c.scopeBefore}</figcaption></figure>
+              <figure class="scope-fig"><img src="assets/color/scope-after.jpg" alt="Scope after" /><figcaption>${c.scopeAfter}</figcaption></figure>
+            </div>
+          </div>
+
+          <div style="margin-top:2.5rem;">
+            <a href="#/projects" class="btn-ghost">${lang === 'fa' ? 'مشاهده همه پروژه‌ها و ریل‌ها ←' : 'All Projects, Reels & Graphics →'}</a>
+          </div>
+        </div>
+      </section>`;
+
+    const rng = document.getElementById('cmpRange');
+    const wrap = document.getElementById('cmpRoad');
+    if (rng && wrap) {
+      rng.addEventListener('input', () => wrap.style.setProperty('--pos', `${rng.value}%`));
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -620,6 +735,8 @@
     if (route.page === 'home') renderHome();
     else if (route.page === 'films') renderFilms();
     else if (route.page === 'film-detail') renderFilmDetail(route.slug);
+    else if (route.page === 'photo') renderPhoto();
+    else if (route.page === 'color') renderColor();
     else if (route.page === 'projects') renderProjects();
     else if (route.page === 'about') renderAbout();
     else if (route.page === 'filmography') renderFilmography();

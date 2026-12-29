@@ -1489,9 +1489,80 @@ html[lang="fa"] .essay-byline {
   color: var(--red);
 }
 
+/* Top nav 447-C & EXNIM logos + page marks + footer links */
+.nav-brand-link {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.nav-mini-logo {
+  display: block;
+  width: auto;
+  height: 15px;
+  object-fit: contain;
+  opacity: 0.85;
+  transition: opacity var(--t-fast);
+  border-radius: 1px;
+}
+
+.nav-logo-exnim {
+  height: 18px;
+}
+
+.nav-brand-link:hover .nav-mini-logo,
+.nav-brand-link.active .nav-mini-logo {
+  opacity: 1;
+}
+
+.page-title-row {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  flex-wrap: wrap;
+}
+
+.page-brand-logo {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  border: 1px solid var(--line);
+  background: #111111;
+}
+
+.page-logo-exnim {
+  height: 40px;
+}
+
+.mobile-menu-sep {
+  height: 1px;
+  background: var(--line);
+  margin: 0.5rem 0;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-links a {
+  color: var(--grey);
+  transition: color var(--t-fast);
+}
+
+.footer-links a:hover,
+.footer-links a.active {
+  color: var(--paper);
+}
+
 @media (max-width: 900px) {
   .essay-band { grid-template-columns: 1fr; gap: 1.5rem; }
   .essay-head { position: static; }
+  .site-footer { flex-direction: column; gap: 0.75rem; text-align: center; }
 }
 
 @media (max-width: 600px) {
