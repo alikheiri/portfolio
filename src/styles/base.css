@@ -458,7 +458,7 @@ main {
 .home-plates {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2rem;
+  gap: 2.75rem;
 }
 
 .plate-link {
@@ -557,7 +557,7 @@ main {
 .films-archive {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 3rem 2.25rem;
+  gap: 4rem 3rem;
 }
 
 .film-entry {
@@ -933,13 +933,13 @@ main {
 .media-grid-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
+  gap: 2.25rem;
 }
 
 .media-grid-4 {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 1.75rem;
 }
 
 .media-card {
@@ -1434,9 +1434,10 @@ main {
 }
 
 html[lang="fa"] .essay-title {
-  font-family: 'Noto Naskh Arabic', 'Estedad', serif;
+  font-family: 'Vazirmatn', sans-serif;
+  font-weight: 600;
   letter-spacing: 0;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .essay-byline {
@@ -1454,17 +1455,18 @@ html[lang="fa"] .essay-byline {
 }
 
 .essay-body {
-  font-family: 'Noto Naskh Arabic', 'Vazirmatn', serif;
-  font-size: 1.03rem;
+  font-family: 'Vazirmatn', sans-serif;
+  font-weight: 300;
+  font-size: 1rem;
   line-height: 2.15;
   letter-spacing: 0;
-  color: rgba(241, 240, 235, 0.88);
+  color: rgba(241, 240, 235, 0.86);
   text-align: right;
-  max-width: 68ch;
+  max-width: 64ch;
 }
 
 .essay-body p + p {
-  margin-top: 1.35rem;
+  margin-top: 1.5rem;
 }
 
 .essay-signature {
@@ -1494,32 +1496,6 @@ html[lang="fa"] .essay-byline {
 
 .essay-footnotes a:hover {
   color: var(--red);
-}
-
-/* Top nav 447-C & EXNIM logos + page marks + footer links */
-.nav-brand-link {
-  display: inline-flex !important;
-  align-items: center;
-  gap: 0.45rem;
-}
-
-.nav-mini-logo {
-  display: block;
-  width: auto;
-  height: 15px;
-  object-fit: contain;
-  opacity: 0.85;
-  transition: opacity var(--t-fast);
-  border-radius: 1px;
-}
-
-.nav-logo-exnim {
-  height: 18px;
-}
-
-.nav-brand-link:hover .nav-mini-logo,
-.nav-brand-link.active .nav-mini-logo {
-  opacity: 1;
 }
 
 .page-title-row {

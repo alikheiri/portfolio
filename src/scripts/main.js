@@ -426,7 +426,7 @@
      ------------------------------------------------------------------------ */
   function renderColor() {
     const c = t().projects;
-    const eyebrow = lang === 'fa' ? '۰۳ / اصلاح رنگ' : '03 / Color Grading';
+    const eyebrow = lang === 'fa' ? 'اصلاح رنگ' : 'Color Grading';
     const title = lang === 'fa' ? 'رنگ' : 'Color';
     const lead = lang === 'fa' ? 'نمونه اصلاح رنگ، مقایسه پیش و پس و اسکوپ‌های تصویر.' : 'Selected color grading study with interactive LOG / graded comparison and scopes.';
     app().innerHTML = `
@@ -491,10 +491,6 @@
           <div class="about-grid">
             <div>
               <p class="about-lead">${c.lead}</p>
-              <p class="about-body">${c.bio1}</p>
-              <p class="about-body">${c.bio2}</p>
-              <div class="sub-heading" style="margin-top:2.25rem;">${c.influencesTitle}</div>
-              <p class="about-body">${c.influencesText}</p>
               <div class="signature-mark">
                 <img src="assets/branding/signature-ali-kheiri.png" alt="Ali Kheiri signature" class="signature-img" />
               </div>

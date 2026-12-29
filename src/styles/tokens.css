@@ -21,14 +21,14 @@
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
 
-  --font-fa-display: 'Estedad', 'Vazirmatn', sans-serif;
-  --font-fa-body: 'Vazirmatn', 'Estedad', sans-serif;
-  --font-fa-serif: 'Noto Naskh Arabic', 'Vazirmatn', serif;
+  --font-fa-display: 'Vazirmatn', sans-serif;
+  --font-fa-body: 'Vazirmatn', sans-serif;
+  --font-fa-serif: 'Vazirmatn', sans-serif;
 
   /* Spacing & Layout */
-  --nav-h: 66px;
-  --max-w: 1380px;
-  --pad-x: clamp(1.25rem, 4vw, 3.25rem);
+  --nav-h: 72px;
+  --max-w: 1320px;
+  --pad-x: clamp(1.5rem, 4.5vw, 3.75rem);
 
   /* Restrained Cinema Motion */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
