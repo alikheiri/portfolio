@@ -344,6 +344,13 @@ main {
   object-fit: cover;
   object-position: center 45%;
   filter: contrast(1.06) brightness(0.62);
+  opacity: 0;
+  transition: opacity 1.4s ease;
+  pointer-events: none;
+}
+
+.hero-still.is-active {
+  opacity: 1;
 }
 
 .hero-vignette {

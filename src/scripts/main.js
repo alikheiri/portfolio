@@ -14,6 +14,8 @@
   let ledgerQuery = '';
   let lbItems = [];
   let lbIdx = 0;
+  let heroTimer = null;
+  let heroIdx = 0;
 
   const t = () => D.ui[lang];
   const app = () => document.getElementById('app');
@@ -57,7 +59,7 @@
     app().innerHTML = `
       <div class="page-enter">
         <section class="hero-auteur">
-          <img src="${D.heroStills[0]}" alt="Ali Kheiri operating a cinema camera outdoors" class="hero-still" id="heroStillImg" />
+          ${D.heroStills.map((s, i) => `<img src="${s}" alt="${c.stillLabels[i] || 'Ali Kheiri film still'}" class="hero-still ${i === heroIdx ? 'is-active' : ''}" data-hero-img="${i}" />`).join('')}
           <div class="hero-vignette" aria-hidden="true"></div>
           <div class="hero-coords" aria-hidden="true">TEHRAN · 35°41'N · 51°23'E</div>
           <div class="hero-bottom">
@@ -66,7 +68,7 @@
               <h1 class="hero-name">${c.name}</h1>
               <div class="hero-roles">${c.roles}</div>
               <div class="hero-still-ctrl" role="tablist" aria-label="Opening film still">
-                ${D.heroStills.map((s, i) => `<button type="button" class="${i === 0 ? 'active' : ''}" data-hero-i="${i}">${c.stillLabels[i]}</button>`).join('')}
+                ${D.heroStills.map((s, i) => `<button type="button" class="${i === heroIdx ? 'active' : ''}" data-hero-i="${i}">${c.stillLabels[i]}</button>`).join('')}
               </div>
             </div>
             <div class="hero-recognition">
@@ -105,13 +107,33 @@
         </section>
       </div>`;
 
+    const setHeroStill = (idx) => {
+      heroIdx = idx % D.heroStills.length;
+      document.querySelectorAll('[data-hero-img]').forEach((img) => {
+        img.classList.toggle('is-active', Number(img.dataset.heroImg) === heroIdx);
+      });
+      document.querySelectorAll('[data-hero-i]').forEach((b) => {
+        b.classList.toggle('active', Number(b.dataset.heroI) === heroIdx);
+      });
+    };
+
+    const startHeroTimer = () => {
+      if (heroTimer) { clearInterval(heroTimer); heroTimer = null; }
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || D.heroStills.length < 2) return;
+      heroTimer = setInterval(() => {
+        setHeroStill((heroIdx + 1) % D.heroStills.length);
+      }, 6000);
+    };
+
     document.querySelectorAll('[data-hero-i]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const i = Number(btn.dataset.heroI);
-        document.getElementById('heroStillImg').src = D.heroStills[i];
-        document.querySelectorAll('[data-hero-i]').forEach((b) => b.classList.toggle('active', b === btn));
+        setHeroStill(Number(btn.dataset.heroI));
+        startHeroTimer();
       });
     });
+
+    startHeroTimer();
   }
 
   /* ------------------------------------------------------------------------
@@ -729,6 +751,7 @@
      Router
      ------------------------------------------------------------------------ */
   function render() {
+    if (heroTimer) { clearInterval(heroTimer); heroTimer = null; }
     const route = getRoute();
     updateChrome(route);
     window.scrollTo({ top: 0, behavior: 'auto' });
