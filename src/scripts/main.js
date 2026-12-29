@@ -602,6 +602,22 @@
             <p class="page-lead">${c.lead}</p>
           </div>
 
+          <div class="award-video-hero">
+            <div class="award-video-frame">
+              <iframe
+                src="https://drive.google.com/file/d/${D.links.awardVideoId}/preview"
+                title="${lang === 'fa' ? 'ویدیو دریافت جایزه' : 'Award Acceptance Video'}"
+                allow="autoplay; fullscreen"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="award-video-meta">
+              <span>${lang === 'fa' ? 'ویدیو دریافت جایزه' : 'Award Acceptance Video'}</span>
+              <a href="${D.links.awardVideoUrl}" target="_blank" rel="noopener">${lang === 'fa' ? 'باز کردن در گوگل درایو ↗' : 'Open in Google Drive ↗'}</a>
+            </div>
+          </div>
+
           <div class="search-bar-row">
             <div class="filter-bar" style="margin:0;padding:0;border:0;">
               ${Object.entries(c.filters).map(([k, lbl]) => `
@@ -613,13 +629,7 @@
 
           <div class="ledger-table" id="ledgerTable"></div>
 
-          <div style="margin-top:3.5rem;display:flex;justify-content:flex-start;">
-            <button type="button" class="btn-line" id="awardVideoBtn" style="margin-top:0;">
-              ${lang === 'fa' ? '▶ مشاهده ویدیو دریافت جایزه' : '▶ Watch Award Acceptance Video'}
-            </button>
-          </div>
-
-          <div style="margin-top:2.5rem;">
+          <div style="margin-top:3.5rem;">
             <button type="button" class="media-card" id="pressZoom" style="width:100%;">
               <div class="media-thumb" style="aspect-ratio:1500/731;"><img src="assets/cinema/festival-press.jpg" alt="Festival certificates and press archive" /></div>
               <div class="media-meta">${c.pressCaption} — ${c.inspect}</div>
@@ -657,12 +667,6 @@
       ledgerQuery = e.target.value;
       updateRows();
     });
-    const avBtn = document.getElementById('awardVideoBtn');
-    if (avBtn) {
-      avBtn.addEventListener('click', () => {
-        openVideo(D.links.awardVideoId, lang === 'fa' ? 'ویدیو دریافت جایزه' : 'Award Acceptance Video', false);
-      });
-    }
     document.getElementById('pressZoom').addEventListener('click', () => {
       openLightbox([{ src: 'assets/cinema/festival-press.jpg', title: c.pressCaption }], 0);
     });

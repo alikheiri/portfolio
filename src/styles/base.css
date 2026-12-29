@@ -1531,6 +1531,54 @@ html[lang="fa"] .essay-byline {
   opacity: 0.9;
 }
 
+.award-video-hero {
+  margin-bottom: clamp(3rem, 5vw, 4.5rem);
+}
+
+.award-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #0a0a0a;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.award-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.award-video-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--grey);
+}
+
+html[lang="fa"] .award-video-meta {
+  font-family: var(--font-fa-body);
+  letter-spacing: 0;
+  font-size: 0.8rem;
+}
+
+.award-video-meta a {
+  color: var(--paper);
+  transition: color var(--t-fast);
+}
+
+.award-video-meta a:hover {
+  color: var(--red);
+}
+
 @media (max-width: 900px) {
   .essay-band { grid-template-columns: 1fr; gap: 1.5rem; }
   .essay-head { position: static; }
