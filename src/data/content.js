@@ -19,6 +19,8 @@ window.PORTFOLIO_DATA = {
     linkedin: 'https://www.linkedin.com/in/alikheiiri/',
     imdb: 'https://www.imdb.com/name/nm15596908/',
     apparatusExanimate: 'https://apparatuss.com/exanimate/',
+    awardVideoId: '1WQE0e0PHcKs2fG746MnyNUZ_7GTIPMNW',
+    awardVideoUrl: 'https://drive.google.com/file/d/1WQE0e0PHcKs2fG746MnyNUZ_7GTIPMNW/view?usp=drive_link',
   },
 
   ui: {

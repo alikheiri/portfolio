@@ -601,7 +601,13 @@
 
           <div class="ledger-table" id="ledgerTable"></div>
 
-          <div style="margin-top:3.5rem;">
+          <div style="margin-top:3.5rem;display:flex;justify-content:flex-start;">
+            <button type="button" class="btn-line" id="awardVideoBtn" style="margin-top:0;">
+              ${lang === 'fa' ? '▶ مشاهده ویدیو دریافت جایزه' : '▶ Watch Award Acceptance Video'}
+            </button>
+          </div>
+
+          <div style="margin-top:2.5rem;">
             <button type="button" class="media-card" id="pressZoom" style="width:100%;">
               <div class="media-thumb" style="aspect-ratio:1500/731;"><img src="assets/cinema/festival-press.jpg" alt="Festival certificates and press archive" /></div>
               <div class="media-meta">${c.pressCaption} — ${c.inspect}</div>
@@ -639,6 +645,12 @@
       ledgerQuery = e.target.value;
       updateRows();
     });
+    const avBtn = document.getElementById('awardVideoBtn');
+    if (avBtn) {
+      avBtn.addEventListener('click', () => {
+        openVideo(D.links.awardVideoId, lang === 'fa' ? 'ویدیو دریافت جایزه' : 'Award Acceptance Video', false);
+      });
+    }
     document.getElementById('pressZoom').addEventListener('click', () => {
       openLightbox([{ src: 'assets/cinema/festival-press.jpg', title: c.pressCaption }], 0);
     });
