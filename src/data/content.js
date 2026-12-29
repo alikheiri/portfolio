@@ -482,6 +482,31 @@ window.PORTFOLIO_DATA = {
       credits: [['Source', 'Google Drive — Cinema / Posters']],
       driveUrl: 'https://drive.google.com/file/d/1d1VJ4uSOtwF8MWACdfUE9uBhPemsgOuW/view?usp=sharing',
     },
+    {
+      slug: 'shutter',
+      index: '10',
+      titleEn: 'Shutter',
+      titleFa: 'شاتر',
+      year: 'Pending',
+      yearFa: 'در حال تکمیل',
+      genreEn: 'Short Film',
+      genreFa: 'فیلم کوتاه',
+      statusEn: 'Tehran Short Film Festival — Official Selection',
+      statusFa: 'راه‌یافته به جشنواره فیلم کوتاه تهران',
+      categories: ['cinematography'],
+      pending: false,
+      poster: null,
+      stills: [],
+      rolesEn: 'Cinematography — Ali Kheiri',
+      rolesFa: 'فیلم‌بردار — علی خیری',
+      synopsisEn: 'Short film photographed by Ali Kheiri, selected for the Tehran Short Film Festival. Director, year, poster, and full credits pending.',
+      synopsisFa: 'فیلم کوتاه با فیلم‌برداری علی خیری، راه‌یافته به جشنواره فیلم کوتاه تهران. نام کارگردان، سال تولید، پوستر و سایر عوامل در حال تکمیل است.',
+      credits: [
+        ['Cinematographer', 'Ali Kheiri'],
+        ['Festival Selection', 'Tehran Short Film Festival'],
+      ],
+      driveUrl: null,
+    },
   ],
 
   skills: {
@@ -528,6 +553,7 @@ window.PORTFOLIO_DATA = {
     { year: '2020', cat: 'experience', title: 'Zeero / zeero.ir', sub: 'Photography', badge: '2026 CV', win: false },
     { year: 'Pending', cat: 'film', title: 'The Hunter / شکارچی', sub: 'Completed · International Distribution · Written, Directed & Cinematography — Ali Kheiri · Prod. Vahid Keshavarz', badge: 'Int. Distribution', win: false },
     { year: 'Pending', cat: 'film', title: 'Elephants Are Loyal to Their Ancestors / فیل‌ها به نیاکانشان پایبندند', sub: 'Draft poster concepts added — full details pending', badge: 'Draft Poster', win: false },
+    { year: 'Pending', cat: 'award', title: 'Tehran Short Film Festival — Iran', sub: 'Shutter / شاتر · Short Film · Cinematography — Ali Kheiri', badge: 'Official Selection', win: false },
   ],
 
   videos: [
