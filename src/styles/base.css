@@ -1579,6 +1579,44 @@ html[lang="fa"] .award-video-meta {
   color: var(--red);
 }
 
+.social-icon-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 0.9rem;
+}
+
+.social-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--line);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  transition: border-color var(--t-fast), color var(--t-fast), background var(--t-fast);
+}
+
+.social-link-btn svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  color: var(--grey);
+  transition: color var(--t-fast);
+}
+
+.social-link-btn:hover {
+  border-color: var(--red);
+  color: var(--paper);
+  background: rgba(168, 50, 40, 0.08);
+}
+
+.social-link-btn:hover svg {
+  color: var(--red);
+}
+
 @media (max-width: 900px) {
   .essay-band { grid-template-columns: 1fr; gap: 1.5rem; }
   .essay-head { position: static; }

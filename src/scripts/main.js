@@ -232,7 +232,6 @@
               <div class="credits-table">
                 ${f.credits.map(([k, v]) => `<div class="credit-row"><span>${k}</span><span>${v}</span></div>`).join('')}
               </div>
-              ${f.driveUrl ? `<div style="margin-top:1.75rem;"><a href="${f.driveUrl}" target="_blank" rel="noopener" class="btn-ghost">${c.trailer} ↗</a></div>` : ''}
             </div>
           </div>
 
@@ -322,7 +321,6 @@
           <div class="proj-block">
             <div class="proj-block-head">
               <h2 class="proj-block-title">${c.photoTitle}</h2>
-              <a href="${D.links.photosDriveFolder}" target="_blank" rel="noopener" class="mono" style="font-size:0.66rem;color:var(--grey);">Drive Archive ↗</a>
             </div>
             ${D.photos.length ? `
               <div class="media-grid-4">
@@ -333,10 +331,8 @@
                     <div class="media-meta">${p.series}</div>
                   </button>`).join('')}
               </div>` : `
-              <div style="padding:2.5rem 0;border-bottom:1px solid var(--line);">
-                <a href="${D.links.photosDriveFolder}" target="_blank" rel="noopener" class="btn-line" style="margin-top:0;">
-                  ${lang === 'fa' ? 'مشاهده آرشیو عکس‌ها در گوگل درایو ↗' : 'Open Photos Archive in Google Drive ↗'}
-                </a>
+              <div class="mono" style="padding:2rem 0;color:var(--grey);font-size:0.78rem;border-bottom:1px solid var(--line);">
+                ${lang === 'fa' ? 'مجموعه عکس‌ها به‌زودی اضافه می‌شود.' : 'Photography selection coming soon.'}
               </div>`}
           </div>
 
@@ -393,10 +389,7 @@
           <div class="proj-block">
             <div class="proj-block-head">
               <h2 class="proj-block-title">${c.photoTitle}</h2>
-              <div style="display:flex;gap:1.25rem;align-items:center;">
-                <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="mono ltr-inline" style="font-size:0.66rem;color:var(--grey);">@exnim ↗</a>
-                <a href="${D.links.photosDriveFolder}" target="_blank" rel="noopener" class="mono" style="font-size:0.66rem;color:var(--grey);">Drive Archive ↗</a>
-              </div>
+              <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="mono ltr-inline" style="font-size:0.66rem;color:var(--grey);">@exnim ↗</a>
             </div>
             ${D.photos.length ? `
               <div class="media-grid-4">
@@ -407,10 +400,8 @@
                     <div class="media-meta">${p.series}</div>
                   </button>`).join('')}
               </div>` : `
-              <div style="padding:3rem 0;border-bottom:1px solid var(--line);">
-                <a href="${D.links.photosDriveFolder}" target="_blank" rel="noopener" class="btn-line" style="margin-top:0;">
-                  ${lang === 'fa' ? 'مشاهده آرشیو عکس‌ها در گوگل درایو ↗' : 'Open Photos Archive in Google Drive ↗'}
-                </a>
+              <div class="mono" style="padding:2.5rem 0;color:var(--grey);font-size:0.78rem;border-bottom:1px solid var(--line);">
+                ${lang === 'fa' ? 'مجموعه عکس‌ها به‌زودی اضافه می‌شود.' : 'Photography selection coming soon.'}
               </div>`}
           </div>
 
@@ -614,7 +605,6 @@
             </div>
             <div class="award-video-meta">
               <span>${lang === 'fa' ? 'ویدیو دریافت جایزه' : 'Award Acceptance Video'}</span>
-              <a href="${D.links.awardVideoUrl}" target="_blank" rel="noopener">${lang === 'fa' ? 'باز کردن در گوگل درایو ↗' : 'Open in Google Drive ↗'}</a>
             </div>
           </div>
 
@@ -710,15 +700,31 @@
               </div>
               <div class="contact-item" style="border-bottom:0;">
                 <div class="contact-label">${c.social}</div>
-                <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:0.75rem;">
-                  <a href="${D.links.imdb}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">IMDb · nm15596908 ↗</a>
-                  <a href="${D.links.instagram}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @a.to.li ↗</a>
-                  <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @exnim ↗</a>
-                  <a href="${D.links.instagram447c}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @447cmovies ↗</a>
-                  <a href="${D.links.apparatusExanimate}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Apparatus · exanimate ↗</a>
-                  <a href="${D.links.linkedin}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">LinkedIn · /in/alikheiiri ↗</a>
-                  <a href="${D.links.portfolioDeckDrive}" target="_blank" rel="noopener" class="btn-ghost">${c.openDeck}</a>
-                  <a href="${D.links.driveRoot}" target="_blank" rel="noopener" class="btn-ghost">${c.openDrive}</a>
+                <div class="social-icon-grid">
+                  <a href="${D.links.imdb}" target="_blank" rel="noopener" class="social-link-btn ltr-inline" aria-label="IMDb">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6.5 9.5v5M9.5 9.5l1.2 3 1.2-3M9.5 9.5v5M11.9 9.5v5M14.2 9.5v5h1.3a1.5 1.5 0 0 0 0-3h-1.3M17.5 9.5v5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>IMDb</span>
+                  </a>
+                  <a href="${D.links.instagram}" target="_blank" rel="noopener" class="social-link-btn ltr-inline" aria-label="Instagram @a.to.li">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                    <span>@a.to.li</span>
+                  </a>
+                  <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="social-link-btn ltr-inline" aria-label="Instagram @exnim">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                    <span>@exnim</span>
+                  </a>
+                  <a href="${D.links.instagram447c}" target="_blank" rel="noopener" class="social-link-btn ltr-inline" aria-label="Instagram @447cmovies">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                    <span>@447cmovies</span>
+                  </a>
+                  <a href="${D.links.linkedin}" target="_blank" rel="noopener" class="social-link-btn ltr-inline" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 10.5v6M8 7.5v.01M12 16.5v-6m0 2c0-1.5 1-2.5 2.5-2.5s2 1 2 2.5v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <span>LinkedIn</span>
+                  </a>
+                  <a href="${D.links.apparatusExanimate}" target="_blank" rel="noopener" class="social-link-btn ltr-inline" aria-label="Apparatus exanimate">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+                    <span>Apparatus</span>
+                  </a>
                 </div>
                 <a href="${D.links.cvLocal}" download="AliKheiri-CV.pdf" class="btn-line">${c.dlCv}</a>
                 <div class="signature-mark" style="margin-top:2.25rem;">
@@ -752,7 +758,6 @@
     const w = document.getElementById('videoIframeWrap');
     w.classList.toggle('vertical', isVert);
     w.innerHTML = `<iframe src="https://drive.google.com/file/d/${id}/preview" allow="autoplay; fullscreen" allowfullscreen title="${title}"></iframe>`;
-    document.getElementById('videoDriveLink').href = `https://drive.google.com/file/d/${id}/view?usp=sharing`;
     document.getElementById('videoModal').classList.add('open');
   }
 
