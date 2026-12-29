@@ -55,7 +55,7 @@
     app().innerHTML = `
       <div class="page-enter">
         <section class="hero-auteur">
-          <img src="${D.heroStills[0]}" alt="Adam, the Ballad of Endless Suffering still" class="hero-still" id="heroStillImg" />
+          <img src="${D.heroStills[0]}" alt="Ali Kheiri operating a cinema camera outdoors" class="hero-still" id="heroStillImg" />
           <div class="hero-vignette" aria-hidden="true"></div>
           <div class="hero-coords" aria-hidden="true">TEHRAN · 35°41'N · 51°23'E</div>
           <div class="hero-bottom">

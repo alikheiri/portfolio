@@ -227,9 +227,9 @@ window.PORTFOLIO_DATA = {
   },
 
   heroStills: [
+    'assets/branding/hero-header.jpg',
     'assets/cinema/stills/adam-snow-cabin.jpg',
     'assets/cinema/stills/deliberate-fisherman.jpg',
-    'assets/cinema/stills/existence-forest-cliff.jpg',
   ],
 
   films: [
