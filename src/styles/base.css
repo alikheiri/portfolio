@@ -1545,18 +1545,14 @@ html[lang="fa"] .essay-byline {
 .signature-mark {
   display: inline-flex;
   align-items: center;
-  gap: 0.9rem;
   margin-top: 2rem;
-  color: var(--red);
-  direction: ltr;
 }
 
-.signature-name {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.85rem;
-  line-height: 1;
-  color: var(--paper);
+.signature-img {
+  display: block;
+  width: clamp(150px, 18vw, 220px);
+  height: auto;
+  opacity: 0.9;
 }
 
 @media (max-width: 900px) {
