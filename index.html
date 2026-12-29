@@ -3,57 +3,97 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ali Kheiri — 447-C | Portfolio</title>
-  <meta name="description" content="Official portfolio workspace for Ali Kheiri (447-C) — Cinematographer, Director, Colorist & Visual Artist." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0b0a'/%3E%3Crect x='6' y='18' width='52' height='28' fill='none' stroke='%23c9a66b' stroke-width='2'/%3E%3Ctext x='32' y='37' font-family='monospace' font-weight='700' font-size='14' fill='%23f0ead6' text-anchor='middle'%3E447-C%3C/text%3E%3C/svg%3E" />
+  <title>Ali Kheiri — Filmmaker, Director, Cinematographer, Editor &amp; Colorist</title>
+  <meta name="description" content="Official portfolio and film archive of Ali Kheiri (447-C) — independent filmmaker, director, cinematographer, film editor, and colorist based in Tehran, Iran." />
+  <meta property="og:title" content="Ali Kheiri — Cinematic Portfolio" />
+  <meta property="og:description" content="Filmmaker, Director, Cinematographer, Editor &amp; Colorist. Selected films, filmography, projects, and recognition." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alikheiri.github.io/portfolio/" />
+  <meta property="og:image" content="https://alikheiri.github.io/portfolio/assets/cinema/stills/adam-snow-cabin.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111111'/%3E%3Cpath d='M12 46 L22 18 L32 46 M16 36 H28' fill='none' stroke='%23F1F0EB' stroke-width='3'/%3E%3Cpath d='M36 18 V46 M52 18 L37 32 L52 46' fill='none' stroke='%23F1F0EB' stroke-width='3'/%3E%3Ccircle cx='52' cy='16' r='3.5' fill='%23A83228'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Estedad:wght@500;700;800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&family=Vazirmatn:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Estedad:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;500;600&family=Oswald:wght@500;600;700&family=Vazirmatn:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="src/styles/tokens.css" />
   <link rel="stylesheet" href="src/styles/base.css" />
   <link rel="stylesheet" href="src/styles/rtl.css" />
 </head>
 <body>
-  <div class="shell">
-    <header class="shell-header">
-      <div class="brand ltr-inline">
-        <span class="brand-code">447-C</span>
-        <span>ALI KHEIRI</span>
+
+  <header class="site-header over-hero" id="siteHeader">
+    <div class="header-inner">
+      <a href="#/" class="ak-home" aria-label="Ali Kheiri Home">
+        <svg class="ak-monogram" viewBox="0 0 40 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M2 26 L12 2 L22 26 M6 18 H18" />
+          <path d="M25 2 V26 M38 2 L26 14 L38 26" />
+          <circle cx="38" cy="3" r="2.2" fill="#A83228" stroke="none" />
+        </svg>
+        <span class="ak-word">447-C</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="primary-nav">
+          <li><a href="#/" data-nav="home">01 Home</a></li>
+          <li><a href="#/films" data-nav="films">02 Films</a></li>
+          <li><a href="#/projects" data-nav="projects">03 Projects</a></li>
+          <li><a href="#/about" data-nav="about">04 About</a></li>
+          <li><a href="#/filmography" data-nav="filmography">05 Filmography</a></li>
+          <li><a href="#/contact" data-nav="contact">06 Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <button type="button" class="lang-switch" id="langSwitch" aria-label="Toggle language between English and Persian"><strong>EN</strong> / FA</button>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span></button>
       </div>
-      <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language">FA</button>
-    </header>
+    </div>
+  </header>
 
-    <main class="shell-main">
-      <div class="eyebrow" data-i18n="eyebrow">Repository Initialized · GitHub Pages Ready</div>
-      <h1 data-i18n="title">Ali Kheiri — Portfolio</h1>
-      <p class="lead" data-i18n="lead">
-        Project structure, design tokens, media folders, RTL typography rules, and automated GitHub Pages deployment are in place and ready for the website build.
-      </p>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+    <a href="#/" data-nav="home">01 Home</a>
+    <a href="#/films" data-nav="films">02 Films</a>
+    <a href="#/projects" data-nav="projects">03 Projects</a>
+    <a href="#/about" data-nav="about">04 About</a>
+    <a href="#/filmography" data-nav="filmography">05 Filmography</a>
+    <a href="#/contact" data-nav="contact">06 Contact</a>
+  </nav>
 
-      <div class="status-grid">
-        <div class="status-item">
-          <div class="status-label" data-i18n="lblUrl">Target URL</div>
-          <div class="status-value ltr-inline">alikheiri.github.io/portfolio</div>
-        </div>
-        <div class="status-item">
-          <div class="status-label" data-i18n="lblStack">Architecture</div>
-          <div class="status-value ltr-inline">HTML · CSS · JS · EN/FA</div>
-        </div>
-        <div class="status-item">
-          <div class="status-label" data-i18n="lblDeploy">Deployment</div>
-          <div class="status-value ltr-inline">GitHub Actions → Pages</div>
-        </div>
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <span id="footerLeft">© Ali Kheiri · 447-C</span>
+    <span id="footerRight">Tehran, Iran · EN / FA</span>
+  </footer>
+
+  <!-- Video Preview Modal -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <div class="mono" id="videoModalTitle" style="font-size:0.78rem;padding-inline-end:2.5rem;"></div>
+      <div class="iframe-wrap" id="videoIframeWrap"></div>
+      <div style="margin-top:0.85rem;text-align:end;">
+        <a href="#" target="_blank" rel="noopener" class="mono" id="videoDriveLink" style="font-size:0.66rem;color:var(--grey);">Open in Google Drive ↗</a>
       </div>
-    </main>
-
-    <footer class="shell-footer">
-      <span class="ltr-inline">© ALI KHEIRI · 447-C</span>
-      <a href="https://github.com/alikheiri/portfolio" target="_blank" rel="noopener" class="ltr-inline">github.com/alikheiri/portfolio ↗</a>
-    </footer>
+    </div>
   </div>
 
+  <!-- Lightbox Modal -->
+  <div class="modal" id="lbModal" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <div class="mono" id="lbTitle" style="font-size:0.74rem;padding-inline-end:2.5rem;"></div>
+      <div class="lb-stage">
+        <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+        <img id="lbImg" src="" alt="" />
+        <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+      </div>
+      <div class="mono" id="lbCount" style="font-size:0.64rem;color:var(--grey);margin-top:0.65rem;"></div>
+    </div>
+  </div>
+
+  <script src="src/data/content.js"></script>
   <script src="src/scripts/main.js"></script>
 </body>
 </html>

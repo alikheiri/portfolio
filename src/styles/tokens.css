@@ -1,36 +1,37 @@
 /* ==========================================================================
-   Ali Kheiri — 447-C | Design Tokens
-   Centralized variables for colors, typography, spacing, and motion.
+   ALI KHEIRI — Experimental Cinematic Portfolio (Concept A: Cinematic Auteur)
+   Exact Palette: Obsidian #111111 · Warm Paper #F1F0EB · Grey #858585 · Red #A83228
    ========================================================================== */
 
 :root {
-  /* Surfaces */
-  --bg-primary: #0b0b0a;
-  --bg-surface: #141412;
-  --bg-elevated: #1c1b18;
+  --obsidian: #111111;
+  --obsidian-deep: #0b0b0b;
+  --obsidian-surface: #171717;
+  --paper: #F1F0EB;
+  --grey: #858585;
+  --red: #A83228;
 
-  /* Ink */
-  --ink-primary: #f0ead6;
-  --ink-secondary: #b7b1a1;
-  --ink-muted: #7c776b;
-
-  /* Accents */
-  --accent: #c9a66b;
-  --accent-secondary: #7ba3ab;
-  --border: rgba(240, 234, 214, 0.14);
+  --line: rgba(241, 240, 235, 0.14);
+  --line-strong: rgba(241, 240, 235, 0.3);
+  --line-paper: rgba(17, 17, 17, 0.16);
 
   /* Typography */
-  --font-en-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-en-mono: 'Space Mono', ui-monospace, monospace;
+  --font-grotesk: 'Oswald', 'Inter', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
   --font-fa-display: 'Estedad', 'Vazirmatn', sans-serif;
   --font-fa-body: 'Vazirmatn', 'Estedad', sans-serif;
+  --font-fa-serif: 'Noto Naskh Arabic', 'Vazirmatn', serif;
 
-  /* Layout */
-  --container-max: 1280px;
-  --radius-sm: 4px;
-  --radius-md: 8px;
+  /* Spacing & Layout */
+  --nav-h: 66px;
+  --max-w: 1380px;
+  --pad-x: clamp(1.25rem, 4vw, 3.25rem);
 
-  /* Motion */
+  /* Restrained Cinema Motion */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --transition: 260ms var(--ease);
+  --t-fast: 240ms;
+  --t-med: 520ms;
 }

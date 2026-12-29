@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Persian RTL Typography & Direction Rules
+   Persian RTL Typography & Adaptive Layout Rules
    ========================================================================== */
 
 html[lang="fa"] {
@@ -12,16 +12,66 @@ html[lang="fa"] body {
   line-height: 1.9;
 }
 
-html[lang="fa"] h1,
-html[lang="fa"] h2,
-html[lang="fa"] h3 {
+html[lang="fa"] .hero-name,
+html[lang="fa"] .page-title,
+html[lang="fa"] .detail-title,
+html[lang="fa"] .proj-block-title,
+html[lang="fa"] .mobile-menu a {
   font-family: var(--font-fa-display);
-  letter-spacing: 0;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
 }
 
+html[lang="fa"] .hero-name {
+  font-weight: 800;
+  font-size: clamp(2.8rem, 7.6vw, 6rem);
+  line-height: 1.08;
+}
+
+html[lang="fa"] .page-title {
+  font-weight: 800;
+  font-size: clamp(2.25rem, 5.2vw, 4.1rem);
+  line-height: 1.15;
+}
+
+html[lang="fa"] .hero-roles,
+html[lang="fa"] .plate-title,
+html[lang="fa"] .film-entry-title,
+html[lang="fa"] .detail-orig,
+html[lang="fa"] .about-lead {
+  font-family: var(--font-fa-serif);
+  font-style: normal;
+  letter-spacing: 0 !important;
+}
+
+html[lang="fa"] .primary-nav a,
 html[lang="fa"] .eyebrow,
-html[lang="fa"] .status-label {
+html[lang="fa"] .filter-tab,
+html[lang="fa"] .spec-k,
+html[lang="fa"] .sub-heading,
+html[lang="fa"] .ledger-cat,
+html[lang="fa"] .ledger-badge,
+html[lang="fa"] .contact-label,
+html[lang="fa"] .btn-line,
+html[lang="fa"] .btn-ghost,
+html[lang="fa"] .back-link,
+html[lang="fa"] .film-pager,
+html[lang="fa"] .hero-still-ctrl,
+html[lang="fa"] .hero-recognition strong,
+html[lang="fa"] .site-footer {
   font-family: var(--font-fa-body);
-  letter-spacing: 0;
-  text-transform: none;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+html[lang="fa"] .hero-vignette {
+  background:
+    linear-gradient(180deg, rgba(17, 17, 17, 0.72) 0%, rgba(17, 17, 17, 0.14) 44%, rgba(17, 17, 17, 0.9) 100%),
+    linear-gradient(270deg, rgba(17, 17, 17, 0.74) 0%, rgba(17, 17, 17, 0) 58%);
+}
+
+html[lang="fa"] .contact-val {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
 }
