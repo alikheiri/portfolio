@@ -492,6 +492,12 @@
               <p class="about-body">${c.bio2}</p>
               <div class="sub-heading" style="margin-top:2.25rem;">${c.influencesTitle}</div>
               <p class="about-body">${c.influencesText}</p>
+              <div class="signature-mark" aria-hidden="true">
+                <span class="signature-name">Ali Kheiri</span>
+                <svg width="88" height="14" viewBox="0 0 88 14" fill="none" stroke="currentColor" stroke-width="1.2">
+                  <path d="M2 10 C 20 2, 34 12, 54 6 C 68 2, 78 9, 86 5" stroke-linecap="round" />
+                </svg>
+              </div>
             </div>
             <div>
               <figure class="about-portrait">
@@ -690,6 +696,12 @@
                   <a href="${D.links.driveRoot}" target="_blank" rel="noopener" class="btn-ghost">${c.openDrive}</a>
                 </div>
                 <a href="${D.links.cvLocal}" download="AliKheiri-CV.pdf" class="btn-line">${c.dlCv}</a>
+                <div class="signature-mark" aria-hidden="true" style="margin-top:2.25rem;">
+                  <span class="signature-name">Ali Kheiri</span>
+                  <svg width="88" height="14" viewBox="0 0 88 14" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <path d="M2 10 C 20 2, 34 12, 54 6 C 68 2, 78 9, 86 5" stroke-linecap="round" />
+                  </svg>
+                </div>
               </div>
             </div>
 

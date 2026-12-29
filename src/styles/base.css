@@ -1566,6 +1566,23 @@ html[lang="fa"] .essay-byline {
   color: var(--paper);
 }
 
+.signature-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 2rem;
+  color: var(--red);
+  direction: ltr;
+}
+
+.signature-name {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.85rem;
+  line-height: 1;
+  color: var(--paper);
+}
+
 @media (max-width: 900px) {
   .essay-band { grid-template-columns: 1fr; gap: 1.5rem; }
   .essay-head { position: static; }
