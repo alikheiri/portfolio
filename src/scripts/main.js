@@ -389,6 +389,41 @@
               </ul>
             </div>
           </div>
+
+          <div class="essay-band">
+            <div class="essay-head">
+              <div class="eyebrow">${lang === 'fa' ? 'یادداشت معرفی' : 'ARTIST INTRODUCTION · ORIGINAL PERSIAN TEXT'}</div>
+              <h2 class="essay-title">${lang === 'fa' ? D.artistEssay.titleFa : D.artistEssay.titleEn}</h2>
+              <div class="essay-byline">${lang === 'fa' ? D.artistEssay.authorFa : D.artistEssay.authorEn}</div>
+            </div>
+            <div class="essay-body" dir="rtl" lang="fa">
+              ${D.artistEssay.paragraphs.map((p) => `<p>${p.replace(/\n/g, '<br />')}</p>`).join('')}
+              <div class="essay-signature">— سیاوش شهبازی</div>
+              <div class="essay-footnotes">
+                <div>${D.artistEssay.footnotes[0]}</div>
+                <div>
+                  ${D.artistEssay.footnotes[1]}
+                  <a href="${D.links.instagram}" target="_blank" rel="noopener" class="ltr-inline">instagram.com/A.to.LI</a>
+                  ·
+                  <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="ltr-inline">instagram.com/Exnim</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="essay-band">
+            <div class="essay-head">
+              <div class="eyebrow">${lang === 'fa' ? 'مجموعه عکس · APPARATUS' : 'PHOTOGRAPHY SERIES · APPARATUS (ORIGINAL PERSIAN TEXT)'}</div>
+              <h2 class="essay-title">${lang === 'fa' ? D.exanimateFeature.titleFa : D.exanimateFeature.titleEn}</h2>
+              <div class="essay-byline ltr-inline">exnim [exanimate] · ${D.exanimateFeature.source}</div>
+            </div>
+            <div class="essay-body" dir="rtl" lang="fa">
+              ${D.exanimateFeature.paragraphs.map((p) => `<p>${p}</p>`).join('')}
+              <div style="margin-top:1.75rem;">
+                <a href="${D.exanimateFeature.url}" target="_blank" rel="noopener" class="btn-line">${lang === 'fa' ? D.exanimateFeature.ctaFa : D.exanimateFeature.ctaEn}</a>
+              </div>
+            </div>
+          </div>
         </div>
       </section>`;
   }
@@ -511,6 +546,8 @@
                 <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:0.75rem;">
                   <a href="${D.links.imdb}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">IMDb · nm15596908 ↗</a>
                   <a href="${D.links.instagram}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @a.to.li ↗</a>
+                  <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @exnim ↗</a>
+                  <a href="${D.links.apparatusExanimate}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Apparatus · exanimate ↗</a>
                   <a href="${D.links.linkedin}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">LinkedIn · /in/alikheiiri ↗</a>
                   <a href="${D.links.portfolioDeckDrive}" target="_blank" rel="noopener" class="btn-ghost">${c.openDeck}</a>
                   <a href="${D.links.driveRoot}" target="_blank" rel="noopener" class="btn-ghost">${c.openDrive}</a>

@@ -1399,6 +1399,101 @@ main {
   .ledger-cat, .ledger-badge { grid-column: 2; justify-self: start; }
 }
 
+/* ==========================================================================
+   EDITORIAL ESSAYS — Artist Introduction & Apparatus Feature
+   ========================================================================== */
+.essay-band {
+  margin-top: 4.5rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(220px, 0.34fr) minmax(0, 0.66fr);
+  gap: 2rem 3.5rem;
+  align-items: start;
+}
+
+.essay-head {
+  position: sticky;
+  top: 6rem;
+}
+
+.essay-title {
+  margin-top: 0.75rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--paper);
+}
+
+html[lang="fa"] .essay-title {
+  font-family: 'Noto Naskh Arabic', 'Estedad', serif;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+.essay-byline {
+  margin-top: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--red);
+}
+
+html[lang="fa"] .essay-byline {
+  font-family: 'Vazirmatn', sans-serif;
+  letter-spacing: 0;
+  font-size: 0.85rem;
+}
+
+.essay-body {
+  font-family: 'Noto Naskh Arabic', 'Vazirmatn', serif;
+  font-size: 1.03rem;
+  line-height: 2.15;
+  letter-spacing: 0;
+  color: rgba(241, 240, 235, 0.88);
+  text-align: right;
+  max-width: 68ch;
+}
+
+.essay-body p + p {
+  margin-top: 1.35rem;
+}
+
+.essay-signature {
+  margin-top: 2rem;
+  font-family: 'Vazirmatn', sans-serif;
+  font-size: 0.95rem;
+  color: var(--paper);
+  letter-spacing: 0;
+}
+
+.essay-footnotes {
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font-family: 'Vazirmatn', sans-serif;
+  font-size: 0.8rem;
+  line-height: 1.9;
+  color: var(--grey);
+  letter-spacing: 0;
+}
+
+.essay-footnotes a {
+  color: var(--paper);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.essay-footnotes a:hover {
+  color: var(--red);
+}
+
+@media (max-width: 900px) {
+  .essay-band { grid-template-columns: 1fr; gap: 1.5rem; }
+  .essay-head { position: static; }
+}
+
 @media (max-width: 600px) {
   .ak-word { display: none; }
   .ak-logo-img { height: 28px; }
