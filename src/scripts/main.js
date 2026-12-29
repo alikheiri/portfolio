@@ -509,6 +509,7 @@
               <div class="contact-item" style="border-bottom:0;">
                 <div class="contact-label">${c.social}</div>
                 <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:0.75rem;">
+                  <a href="${D.links.imdb}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">IMDb · nm15596908 ↗</a>
                   <a href="${D.links.instagram}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @a.to.li ↗</a>
                   <a href="${D.links.linkedin}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">LinkedIn · /in/alikheiiri ↗</a>
                   <a href="${D.links.portfolioDeckDrive}" target="_blank" rel="noopener" class="btn-ghost">${c.openDeck}</a>

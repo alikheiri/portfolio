@@ -15,6 +15,7 @@ window.PORTFOLIO_DATA = {
     phoneRaw: '09101431662',
     instagram: 'https://www.instagram.com/a.to.li',
     linkedin: 'https://www.linkedin.com/in/alikheiiri/',
+    imdb: 'https://www.imdb.com/name/nm15596908/',
   },
 
   ui: {
