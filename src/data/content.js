@@ -608,6 +608,7 @@ window.PORTFOLIO_DATA = {
 
   graphics: [
     { src: 'assets/graphics/logos/logo-447c.jpg', title: '447-C', cat: 'Logo', contain: true },
+    { src: 'assets/graphics/logos/logo-exnim.png', title: 'EXNIM', cat: 'Logo', contain: true },
     { src: 'assets/graphics/logos/logo-2.jpg', title: 'Ava Art House', cat: 'Logo', contain: true },
     { src: 'assets/graphics/logos/logo-1.jpg', title: 'Leon Solar', cat: 'Logo', contain: true },
     { src: 'assets/graphics/cards/card-1.jpg', title: 'Identity Mockup I', cat: 'Business Card', contain: false },
