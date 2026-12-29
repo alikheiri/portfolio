@@ -23,14 +23,14 @@ window.PORTFOLIO_DATA = {
   ui: {
     en: {
       nav: {
-        home: 'Home',
-        films: 'Film',
-        photo: 'Photo',
+        home: '01 Home',
+        films: '02 Films',
+        photo: '03 Photos',
         color: 'Color',
-        projects: 'Projects',
-        about: 'About',
-        filmography: 'Filmography',
-        contact: 'Contact',
+        projects: '04 Projects',
+        about: '05 About',
+        filmography: '06 Filmography',
+        contact: '07 Contact',
       },
       home: {
         eyebrow: '01 / Independent Cinema · Archive',
@@ -128,14 +128,14 @@ window.PORTFOLIO_DATA = {
 
     fa: {
       nav: {
-        home: 'خانه',
-        films: 'فیلم',
-        photo: 'عکس',
+        home: '۰۱ خانه',
+        films: '۰۲ فیلم‌ها',
+        photo: '۰۳ عکس‌ها',
         color: 'رنگ',
-        projects: 'پروژه‌ها',
-        about: 'درباره',
-        filmography: 'فیلم‌شناسی',
-        contact: 'تماس',
+        projects: '۰۴ پروژه‌ها',
+        about: '۰۵ درباره',
+        filmography: '۰۶ فیلم‌شناسی',
+        contact: '۰۷ تماس',
       },
       home: {
         eyebrow: '۰۱ / سینمای مستقل · آرشیو',

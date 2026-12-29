@@ -133,7 +133,7 @@ button {
 .primary-nav {
   display: flex;
   align-items: center;
-  gap: clamp(1rem, 2.2vw, 2.15rem);
+  gap: clamp(0.75rem, 1.4vw, 1.55rem);
   list-style: none;
 }
 
@@ -1542,30 +1542,6 @@ html[lang="fa"] .essay-byline {
   height: 40px;
 }
 
-.mobile-menu-sep {
-  height: 1px;
-  background: var(--line);
-  margin: 0.5rem 0;
-}
-
-.footer-links {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-.footer-links a {
-  color: var(--grey);
-  transition: color var(--t-fast);
-}
-
-.footer-links a:hover,
-.footer-links a.active {
-  color: var(--paper);
-}
-
 .signature-mark {
   display: inline-flex;
   align-items: center;
@@ -1586,7 +1562,6 @@ html[lang="fa"] .essay-byline {
 @media (max-width: 900px) {
   .essay-band { grid-template-columns: 1fr; gap: 1.5rem; }
   .essay-head { position: static; }
-  .site-footer { flex-direction: column; gap: 0.75rem; text-align: center; }
 }
 
 @media (max-width: 600px) {
