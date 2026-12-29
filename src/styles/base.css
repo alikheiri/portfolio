@@ -113,6 +113,13 @@ button {
   display: block;
 }
 
+.ak-logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
 .ak-word {
   font-family: var(--font-mono);
   font-size: 0.68rem;
@@ -1394,6 +1401,7 @@ main {
 
 @media (max-width: 600px) {
   .ak-word { display: none; }
+  .ak-logo-img { height: 28px; }
   .home-plates,
   .films-archive,
   .media-grid-3,
