@@ -1,0 +1,19 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp / Build
+node_modules/
+dist/
+.cache/
+*.log
+*.zip
+*.tar.gz
+
+# Local raw media backups (keep optimized web assets only)
+raw_media/
+tmp/

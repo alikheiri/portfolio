@@ -1,0 +1,30 @@
+{
+  "site": {
+    "owner": "Ali Kheiri",
+    "label": "447-C",
+    "url": "https://alikheiri.github.io/portfolio/",
+    "location": "Tehran, Iran",
+    "defaultLang": "en",
+    "supportedLangs": ["en", "fa"]
+  },
+  "contact": {
+    "email": "alikheiri@live.com",
+    "phone": "+98 910 143 1662",
+    "instagram": "https://www.instagram.com/a.to.li",
+    "linkedin": "https://www.linkedin.com/in/alikheiiri/"
+  },
+  "archive": {
+    "driveRoot": "https://drive.google.com/drive/folders/1GwcvYu5K9YX9PQ5R3ccubN0e3h9N4Nb9",
+    "cvPdf": "https://drive.google.com/file/d/1zAL26a-L5ZNPBzN0rn_6O30niuXQxfMV/view?usp=sharing"
+  },
+  "sections": [
+    "about",
+    "films",
+    "color",
+    "videos",
+    "photos",
+    "graphics",
+    "awards",
+    "contact"
+  ]
+}

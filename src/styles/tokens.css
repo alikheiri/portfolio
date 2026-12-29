@@ -1,0 +1,36 @@
+/* ==========================================================================
+   Ali Kheiri — 447-C | Design Tokens
+   Centralized variables for colors, typography, spacing, and motion.
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --bg-primary: #0b0b0a;
+  --bg-surface: #141412;
+  --bg-elevated: #1c1b18;
+
+  /* Ink */
+  --ink-primary: #f0ead6;
+  --ink-secondary: #b7b1a1;
+  --ink-muted: #7c776b;
+
+  /* Accents */
+  --accent: #c9a66b;
+  --accent-secondary: #7ba3ab;
+  --border: rgba(240, 234, 214, 0.14);
+
+  /* Typography */
+  --font-en-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-en-mono: 'Space Mono', ui-monospace, monospace;
+  --font-fa-display: 'Estedad', 'Vazirmatn', sans-serif;
+  --font-fa-body: 'Vazirmatn', 'Estedad', sans-serif;
+
+  /* Layout */
+  --container-max: 1280px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 260ms var(--ease);
+}
