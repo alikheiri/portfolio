@@ -150,7 +150,10 @@
               <div class="eyebrow">${c.eyebrow}</div>
               <div class="page-title-row">
                 <h1 class="page-title">${c.title}</h1>
-                <img src="assets/graphics/logos/logo-447c.jpg" alt="447-C" class="page-brand-logo page-logo-447c" />
+                <a href="${D.links.instagram447c}" target="_blank" rel="noopener" aria-label="447-C Movies Instagram" style="display:inline-flex;align-items:center;gap:0.65rem;">
+                  <img src="assets/graphics/logos/logo-447c.jpg" alt="447-C" class="page-brand-logo page-logo-447c" />
+                  <span class="mono ltr-inline" style="font-size:0.66rem;color:var(--grey);">@447cmovies ↗</span>
+                </a>
               </div>
             </div>
             <p class="page-lead">${c.lead}</p>
@@ -690,6 +693,7 @@
                   <a href="${D.links.imdb}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">IMDb · nm15596908 ↗</a>
                   <a href="${D.links.instagram}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @a.to.li ↗</a>
                   <a href="${D.links.instagramExnim}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @exnim ↗</a>
+                  <a href="${D.links.instagram447c}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Instagram · @447cmovies ↗</a>
                   <a href="${D.links.apparatusExanimate}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">Apparatus · exanimate ↗</a>
                   <a href="${D.links.linkedin}" target="_blank" rel="noopener" class="btn-ghost ltr-inline">LinkedIn · /in/alikheiiri ↗</a>
                   <a href="${D.links.portfolioDeckDrive}" target="_blank" rel="noopener" class="btn-ghost">${c.openDeck}</a>
