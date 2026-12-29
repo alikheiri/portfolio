@@ -289,6 +289,7 @@ window.PORTFOLIO_DATA = {
       pending: true,
       poster: 'assets/cinema/posters/elephants-poster.jpg',
       stills: [
+        'assets/cinema/stills/elephants-title-card.jpg',
         'assets/cinema/posters/elephants-poster-color.jpg',
       ],
       rolesEn: 'Ali Kheiri (Poster Concept)',
