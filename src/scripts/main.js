@@ -326,7 +326,7 @@
               <div class="media-grid-4">
                 ${D.photos.map((p, i) => `
                   <button type="button" class="media-card" data-pi="${i}">
-                    <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" /></div>
+                    <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" loading="lazy" /></div>
                     <div class="media-title">${p.title}</div>
                     <div class="media-meta">${p.series}</div>
                   </button>`).join('')}
@@ -395,7 +395,7 @@
               <div class="media-grid-4">
                 ${D.photos.map((p, i) => `
                   <button type="button" class="media-card" data-pi="${i}">
-                    <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" /></div>
+                    <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" loading="lazy" /></div>
                     <div class="media-title">${p.title}</div>
                     <div class="media-meta">${p.series}</div>
                   </button>`).join('')}
