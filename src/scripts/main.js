@@ -258,11 +258,10 @@
   }
 
   /* ------------------------------------------------------------------------
-     03. PROJECTS — Color Grading, Videos, Photos, Graphics
+     03. COLOR GRADE
      ------------------------------------------------------------------------ */
   function renderProjects() {
     const c = t().projects;
-    const vList = projVideoFilter === 'all' ? D.videos : D.videos.filter((v) => v.cat === projVideoFilter);
     app().innerHTML = `
       <section class="page-band page-enter">
         <div class="wrap">
@@ -274,7 +273,6 @@
             <p class="page-lead">${c.lead}</p>
           </div>
 
-          <!-- Color Grading -->
           <div class="proj-block">
             <div class="proj-block-head">
               <h2 class="proj-block-title">${c.colorTitle}</h2>
@@ -293,63 +291,6 @@
               <figure class="scope-fig"><img src="assets/color/scope-after.jpg" alt="Scope after" /><figcaption>${c.scopeAfter}</figcaption></figure>
             </div>
           </div>
-
-          <!-- Videos & Reels -->
-          <div class="proj-block">
-            <div class="proj-block-head">
-              <h2 class="proj-block-title">${c.videoTitle}</h2>
-              <div class="filter-bar" style="margin:0;padding:0;border:0;">
-                ${[['all', c.all], ['tizer', c.tizer], ['reels', c.reels], ['samples', c.samples]].map(([k, l]) =>
-                  `<button type="button" class="filter-tab ${projVideoFilter === k ? 'active' : ''}" data-vf="${k}">${l}</button>`
-                ).join('')}
-              </div>
-            </div>
-            <div class="media-grid-3">
-              ${vList.map((v) => `
-                <button type="button" class="media-card" data-vid="${v.id}" data-vt="${v.title}" data-vv="${v.vertical}">
-                  <div class="media-thumb ${v.vertical ? 'reel' : ''}">
-                    <img src="${v.thumb}" alt="${v.title}" />
-                    <span class="play-mark">▶</span>
-                  </div>
-                  <div class="media-title">${v.title}</div>
-                  <div class="media-meta">${v.meta}</div>
-                </button>`).join('')}
-            </div>
-          </div>
-
-          <!-- Photography -->
-          <div class="proj-block">
-            <div class="proj-block-head">
-              <h2 class="proj-block-title">${c.photoTitle}</h2>
-            </div>
-            ${D.photos.length ? `
-              <div class="media-grid-4">
-                ${D.photos.map((p, i) => `
-                  <button type="button" class="media-card" data-pi="${i}">
-                    <div class="media-thumb p43"><img src="${p.src}" alt="${p.series} ${p.title}" loading="lazy" /></div>
-                    <div class="media-title">${p.title}</div>
-                    <div class="media-meta">${p.series}</div>
-                  </button>`).join('')}
-              </div>` : `
-              <div class="mono" style="padding:2rem 0;color:var(--grey);font-size:0.78rem;border-bottom:1px solid var(--line);">
-                ${lang === 'fa' ? 'مجموعه عکس‌ها به‌زودی اضافه می‌شود.' : 'Photography selection coming soon.'}
-              </div>`}
-          </div>
-
-          <!-- Graphic Design -->
-          <div class="proj-block">
-            <div class="proj-block-head">
-              <h2 class="proj-block-title">${c.graphicTitle}</h2>
-            </div>
-            <div class="media-grid-4">
-              ${D.graphics.map((g, i) => `
-                <button type="button" class="media-card" data-gi="${i}">
-                  <div class="media-thumb ${g.contain ? 'sq contain' : 'p43'}"><img src="${g.src}" alt="${g.title}" /></div>
-                  <div class="media-title">${g.title}</div>
-                  <div class="media-meta">${g.cat}</div>
-                </button>`).join('')}
-            </div>
-          </div>
         </div>
       </section>`;
 
@@ -358,10 +299,6 @@
     if (rng && wrap) {
       rng.addEventListener('input', () => wrap.style.setProperty('--pos', `${rng.value}%`));
     }
-    document.querySelectorAll('[data-vf]').forEach((b) => b.addEventListener('click', () => { projVideoFilter = b.dataset.vf; renderProjects(); }));
-    document.querySelectorAll('[data-vid]').forEach((b) => b.addEventListener('click', () => openVideo(b.dataset.vid, b.dataset.vt, b.dataset.vv === 'true')));
-    document.querySelectorAll('[data-pi]').forEach((b) => b.addEventListener('click', () => openLightbox(D.photos.map((p) => ({ src: p.src, title: `${p.series} — ${p.title}` })), Number(b.dataset.pi))));
-    document.querySelectorAll('[data-gi]').forEach((b) => b.addEventListener('click', () => openLightbox(D.graphics.map((g) => ({ src: g.src, title: `${g.title} (${g.cat})` })), Number(b.dataset.gi))));
   }
 
   /* ------------------------------------------------------------------------
